@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Ecosystem for Developers — Workshop</title>
+    <meta
+      name="description"
+      content="A clean, hands-on 3-hour workshop for developers and tech leads to understand the modern AI tools landscape and pick the right tools for the task."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand" aria-label="Workshop brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">AI Ecosystem</span>
+        </div>
+
+        <nav aria-label="Primary navigation" class="top-nav">
+          <a href="#about">About</a>
+          <a href="#curriculum">What you’ll learn</a>
+          <a href="#tools">Tooling map</a>
+          <a href="#signup" class="nav-cta">Sign up</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Workshop for builders</p>
+            <h1>AI Ecosystem for Developers</h1>
+            <p class="subhead">
+              Understand the modern AI tools landscape—from LLMs and coding assistants
+              to local models and UI builders—so you can choose the right approach
+              with confidence.
+            </p>
+
+            <div class="meta-row" role="list" aria-label="Workshop format">
+              <div class="meta-pill" role="listitem">3 hours</div>
+              <div class="meta-pill" role="listitem">Hands-on</div>
+              <div class="meta-pill" role="listitem">With homework</div>
+            </div>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#signup">Sign up for next cohort</a>
+              <a class="button button-ghost" href="#curriculum">See what you’ll learn</a>
+            </div>
+
+            <p class="small-print">
+              No hype. Just practical mental models and a tooling map you can reuse on real work.
+            </p>
+          </div>
+
+          <aside class="hero-panel" aria-label="Who this is for">
+            <h2 class="panel-title">Who it’s for</h2>
+            <p class="panel-text">
+              Developers and tech leads who want to work with AI tools
+              productively—understanding what’s going on under the hood and
+              when to use each tool.
+            </p>
+
+            <div class="divider"></div>
+
+            <h3 class="panel-subtitle">You’ll leave with</h3>
+            <ul class="panel-list">
+              <li>How LLMs work in practice (not just definitions)</li>
+              <li>A workflow for agent automation</li>
+              <li>A shortlist of UI builders to match different product needs</li>
+              <li>Practical guidance for local models with Ollama</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-head">
+            <h2>What this workshop is about</h2>
+            <p>
+              The AI landscape moves fast. This session helps you connect the dots
+              between models, assistants, local inference, and UI tooling—so you
+              can ship outcomes instead of collecting experiments.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <h3>LLMs & coding assistants</h3>
+              <p>
+                Learn how prompts, context, and tool use shape real behavior—and
+                how assistants support (and sometimes mislead) you.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Local models</h3>
+              <p>
+                Run models on your machine with Ollama and understand the tradeoffs
+                around privacy, latency, and capability.
+              </p>
+            </article>
+            <article class="card">
+              <h3>UI builders & agents</h3>
+              <p>
+                Build faster with UI-first tools and automate workflows with agent-style
+                automation—while keeping the process observable.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="curriculum">
+        <div class="container">
+          <div class="section-head">
+            <h2>What participants will learn</h2>
+            <p>
+              Structured sessions, live demos, and short exercises you can complete
+              during and after the workshop.
+            </p>
+          </div>
+
+          <div class="learning-grid">
+            <div class="learning-item">
+              <h3>How LLMs work in practice</h3>
+              <p>Context windows, prompting patterns, and tool calling—translated into everyday engineering decisions.</p>
+            </div>
+
+            <div class="learning-item">
+              <h3>Warp Terminal & agent automation</h3>
+              <p>Automate repetitive tasks with an agent mindset, keep outputs trustworthy, and build reliable routines.</p>
+            </div>
+
+            <div class="learning-item">
+              <h3>UI builders: V0, Bolt, Lovable</h3>
+              <p>When to use each builder, how they differ, and how to turn prototypes into something maintainable.</p>
+            </div>
+
+            <div class="learning-item">
+              <h3>Local models with Ollama</h3>
+              <p>Choosing a model, running locally, and connecting local inference to real developer workflows.</p>
+            </div>
+
+            <div class="learning-item learning-wide">
+              <h3>How to pick the right tool for the task</h3>
+              <p>
+                A practical decision framework: expected output quality, privacy needs, iteration speed,
+                cost, and integration complexity.
+              </p>
+            </div>
+          </div>
+
+          <div class="homework">
+            <p class="homework-title">Homework (included)</p>
+            <p class="homework-text">
+              After the workshop, you’ll complete a short build: map a real task to the right AI approach
+              and document your choices. You can bring your own example (or use a provided one).
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="tools">
+        <div class="container">
+          <div class="section-head">
+            <h2>A quick tooling map</h2>
+            <p>Use this as a mental index while you explore the ecosystem.</p>
+          </div>
+
+          <div class="map">
+            <div class="map-row">
+              <div class="map-node">
+                <p class="map-kicker">Core</p>
+                <p class="map-title">LLMs</p>
+                <p class="map-desc">Reasoning + text/code generation.</p>
+              </div>
+              <div class="map-arrow" aria-hidden="true">→</div>
+              <div class="map-node">
+                <p class="map-kicker">Assist</p>
+                <p class="map-title">Coding assistants</p>
+                <p class="map-desc">Faster development with guardrails.</p>
+              </div>
+            </div>
+
+            <div class="map-row">
+              <div class="map-node">
+                <p class="map-kicker">Automate</p>
+                <p class="map-title">Agent workflows</p>
+                <p class="map-desc">Repeatable actions with observable steps.</p>
+              </div>
+              <div class="map-arrow" aria-hidden="true">→</div>
+              <div class="map-node">
+                <p class="map-kicker">Ship</p>
+                <p class="map-title">UI builders</p>
+                <p class="map-desc">Prototype to interface quickly.</p>
+              </div>
+            </div>
+
+            <div class="map-row">
+              <div class="map-node">
+                <p class="map-kicker">Run</p>
+                <p class="map-title">Local inference</p>
+                <p class="map-desc">Ollama for privacy and iteration control.</p>
+              </div>
+              <div class="map-arrow" aria-hidden="true">→</div>
+              <div class="map-node">
+                <p class="map-kicker">Decide</p>
+                <p class="map-title">Right tool</p>
+                <p class="map-desc">Match constraints to outcomes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="signup">
+        <div class="container signup">
+          <div class="signup-head">
+            <h2>Sign up for next cohort</h2>
+            <p>
+              Reserve your spot and get cohort details. (This demo form stores nothing;
+              wire it up to your backend or mailing list when you’re ready.)
+            </p>
+          </div>
+
+          <form class="signup-form" id="signupForm">
+            <label class="field">
+              <span class="field-label">Email</span>
+              <input
+                type="email"
+                name="email"
+                autocomplete="email"
+                placeholder="you@company.com"
+                required
+              />
+            </label>
+
+            <label class="field">
+              <span class="field-label">Role</span>
+              <select name="role" required>
+                <option value="" selected disabled>Select one</option>
+                <option>Developer</option>
+                <option>Tech Lead</option>
+                <option>Engineering Manager</option>
+                <option>Product / Founder</option>
+                <option>Other</option>
+              </select>
+            </label>
+
+            <button class="button button-primary" type="submit">Request cohort details</button>
+            <p class="form-hint" id="formHint" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-text">
+          AI Ecosystem for Developers — clean, practical, hands-on.
+        </p>
+        <p class="footer-subtext">
+          Built as a static landing page. Customize the signup action as needed.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const form = document.getElementById("signupForm");
+      const hint = document.getElementById("formHint");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const formData = new FormData(form);
+        const email = String(formData.get("email") || "").trim();
+        const role = String(formData.get("role") || "").trim();
+
+        if (!email.includes("@") || email.length < 5) {
+          hint.textContent = "Please enter a valid email address.";
+          return;
+        }
+        if (!role) {
+          hint.textContent = "Please choose your role.";
+          return;
+        }
+
+        hint.textContent =
+          "Thanks! Your request is captured locally for this demo. Wire this form to your signup flow when ready.";
+        form.reset();
+      });
+    </script>
+  </body>
+</html>
+
